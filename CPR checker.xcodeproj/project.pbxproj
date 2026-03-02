@@ -6,8 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BEAD00012F50000100AAA111 /* AdMobBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEAD00002F50000100AAA111 /* AdMobBannerView.swift */; };
+		BEAD00102F50000200AAA111 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = BEAD00122F50000200AAA111 /* GoogleMobileAds */; };
+		BED8D15F2F34853F00659DF8 /* FreeRhythmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED8D15E2F34853F00659DF8 /* FreeRhythmView.swift */; };
+		BED8D1612F34951200659DF8 /* ThirtyCountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED8D1602F34951200659DF8 /* ThirtyCountView.swift */; };
+		BEE222BA2F3478EC00D2F9BB /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE222B92F3478EC00D2F9BB /* HomeView.swift */; };
+		BEE222BC2F34796F00D2F9BB /* RhythmCheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE222BB2F34796F00D2F9BB /* RhythmCheckView.swift */; };
+		BEE222BE2F34799700D2F9BB /* PrimaryLargeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE222BD2F34799700D2F9BB /* PrimaryLargeButton.swift */; };
+		BEE222C02F347A0A00D2F9BB /* MetronomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE222BF2F347A0A00D2F9BB /* MetronomeView.swift */; };
+		BEE222C22F347A2600D2F9BB /* SoundTrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE222C12F347A2600D2F9BB /* SoundTrainingView.swift */; };
+		BEEF10022F40000100AAA111 /* BPMCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEEF10012F40000100AAA111 /* BPMCalculator.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BE7BE1912F3474B200E48EAD /* CPR checker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CPR checker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEAD00002F50000100AAA111 /* AdMobBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdMobBannerView.swift; sourceTree = "<group>"; };
+		BED8D15E2F34853F00659DF8 /* FreeRhythmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeRhythmView.swift; sourceTree = "<group>"; };
+		BED8D1602F34951200659DF8 /* ThirtyCountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThirtyCountView.swift; sourceTree = "<group>"; };
+		BEE222B92F3478EC00D2F9BB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BEE222BB2F34796F00D2F9BB /* RhythmCheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhythmCheckView.swift; sourceTree = "<group>"; };
+		BEE222BD2F34799700D2F9BB /* PrimaryLargeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryLargeButton.swift; sourceTree = "<group>"; };
+		BEE222BF2F347A0A00D2F9BB /* MetronomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeView.swift; sourceTree = "<group>"; };
+		BEE222C12F347A2600D2F9BB /* SoundTrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundTrainingView.swift; sourceTree = "<group>"; };
+		BEEF10012F40000100AAA111 /* BPMCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BPMCalculator.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +45,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEAD00102F50000200AAA111 /* GoogleMobileAds in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -34,6 +57,15 @@
 			children = (
 				BE7BE1932F3474B200E48EAD /* CPR checker */,
 				BE7BE1922F3474B200E48EAD /* Products */,
+				BEAD00002F50000100AAA111 /* AdMobBannerView.swift */,
+				BEEF10012F40000100AAA111 /* BPMCalculator.swift */,
+				BEE222B92F3478EC00D2F9BB /* HomeView.swift */,
+				BEE222BB2F34796F00D2F9BB /* RhythmCheckView.swift */,
+				BEE222BD2F34799700D2F9BB /* PrimaryLargeButton.swift */,
+				BEE222BF2F347A0A00D2F9BB /* MetronomeView.swift */,
+				BEE222C12F347A2600D2F9BB /* SoundTrainingView.swift */,
+				BED8D15E2F34853F00659DF8 /* FreeRhythmView.swift */,
+				BED8D1602F34951200659DF8 /* ThirtyCountView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -65,6 +97,7 @@
 			);
 			name = "CPR checker";
 			packageProductDependencies = (
+				BEAD00122F50000200AAA111 /* GoogleMobileAds */,
 			);
 			productName = "CPR checker";
 			productReference = BE7BE1912F3474B200E48EAD /* CPR checker.app */;
@@ -91,9 +124,18 @@
 			knownRegions = (
 				en,
 				Base,
+				ja,
+				pt,
+				es,
+				ko,
+				"zh-Hans",
+				"zh-Hant",
 			);
 			mainGroup = BE7BE1882F3474B100E48EAD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BEAD00112F50000200AAA111 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BE7BE1922F3474B200E48EAD /* Products */;
 			projectDirPath = "";
@@ -119,6 +161,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEAD00012F50000100AAA111 /* AdMobBannerView.swift in Sources */,
+				BEEF10022F40000100AAA111 /* BPMCalculator.swift in Sources */,
+				BED8D15F2F34853F00659DF8 /* FreeRhythmView.swift in Sources */,
+				BEE222C02F347A0A00D2F9BB /* MetronomeView.swift in Sources */,
+				BED8D1612F34951200659DF8 /* ThirtyCountView.swift in Sources */,
+				BEE222BA2F3478EC00D2F9BB /* HomeView.swift in Sources */,
+				BEE222BC2F34796F00D2F9BB /* RhythmCheckView.swift in Sources */,
+				BEE222C22F347A2600D2F9BB /* SoundTrainingView.swift in Sources */,
+				BEE222BE2F34799700D2F9BB /* PrimaryLargeButton.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -252,23 +303,25 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 87M4KMG4N4;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CPR Checker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.loco.CPR-checker";
+				MARKETING_VERSION = 2.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.KEN.CPRChecker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -284,23 +337,25 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 87M4KMG4N4;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CPR Checker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.loco.CPR-checker";
+				MARKETING_VERSION = 2.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.KEN.CPRChecker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -332,6 +387,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BEAD00112F50000200AAA111 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BEAD00122F50000200AAA111 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BEAD00112F50000200AAA111 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BE7BE1892F3474B200E48EAD /* Project object */;
 }

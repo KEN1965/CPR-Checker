@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct CPR_checkerApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
+                .task {
+                    AdConsentManager.shared.requestConsentAndStartAdsIfNeeded()
+                }
         }
     }
 }
